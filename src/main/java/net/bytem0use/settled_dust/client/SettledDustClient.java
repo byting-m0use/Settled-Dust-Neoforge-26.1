@@ -12,9 +12,9 @@ import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
-@Mod(value = SettledDust.MODID, dist = Dist.CLIENT)
+@Mod(value = SettledDust.MOD_ID, dist = Dist.CLIENT)
 // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-@EventBusSubscriber(modid = SettledDust.MODID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = SettledDust.MOD_ID, value = Dist.CLIENT)
 public class SettledDustClient {
     public SettledDustClient(ModContainer container) {
         // Allows NeoForge to create a config screen for this mod's configs.

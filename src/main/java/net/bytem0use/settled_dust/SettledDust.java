@@ -1,5 +1,6 @@
 package net.bytem0use.settled_dust;
 
+import net.bytem0use.settled_dust.common.init.SettledDustEffects;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -15,10 +16,10 @@ import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
-@Mod(SettledDust.MODID)
+@Mod(SettledDust.MOD_ID)
 public class SettledDust {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "sd";
+    public static final String MOD_ID = "sd";
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
@@ -27,6 +28,8 @@ public class SettledDust {
         modEventBus.addListener(this::commonSetup);
 
         NeoForge.EVENT_BUS.register(this);
+
+        SettledDustEffects.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
