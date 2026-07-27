@@ -1,6 +1,8 @@
 package net.bytem0use.settled_dust;
 
 import net.bytem0use.settled_dust.common.init.SettledDustEffects;
+import net.bytem0use.settled_dust.common.init.SettledDustEntities;
+import net.bytem0use.settled_dust.common.init.SettledDustItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -30,6 +32,10 @@ public class SettledDust {
         NeoForge.EVENT_BUS.register(this);
 
         SettledDustEffects.register(modEventBus);
+
+        SettledDustItems.register(modEventBus);
+
+        SettledDustEntities.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

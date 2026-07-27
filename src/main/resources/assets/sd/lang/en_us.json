@@ -1,4 +1,6 @@
 {
   "effect.sd.deteriorate": "Deterioration",
-  "effect.sd.deteriorate.description": "Causes weakened damage and mining strength"
+  "effect.sd.deteriorate.description": "Causes weakened damage and mining strength",
+
+  "item.sd.undead_heart": "Undead Heart"
 }

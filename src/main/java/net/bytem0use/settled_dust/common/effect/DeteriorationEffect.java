@@ -16,7 +16,7 @@ public class DeteriorationEffect extends MobEffect {
         if (mob.getHealth() > 1.0F) {
             var dTypeReg = mob.damageSources().damageTypes;
             var dType = dTypeReg.get(net.neoforged.neoforge.common.NeoForgeMod.POISON_DAMAGE).orElse(dTypeReg.getOrThrow(net.minecraft.world.damagesource.DamageTypes.MAGIC));
-            mob.hurtServer(serverLevel, new net.minecraft.world.damagesource.DamageSource(dType), 1.0F);
+            mob.hurtServer(serverLevel, new net.minecraft.world.damagesource.DamageSource(dType), .5F);
 
 
         }

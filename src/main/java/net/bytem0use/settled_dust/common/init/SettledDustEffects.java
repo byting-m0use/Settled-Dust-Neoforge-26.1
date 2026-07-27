@@ -20,7 +20,7 @@ public class SettledDustEffects {
 
     static {
         DETERIORATION_EFFECT = MOB_EFFECTS.register("deteriorate",
-                () -> new DeteriorationEffect(MobEffectCategory.HARMFUL, 0xd95218).addAttributeModifier(Attributes.ATTACK_DAMAGE, Identifier.withDefaultNamespace("effect.slowness"), -0.1F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
+                () -> new DeteriorationEffect(MobEffectCategory.HARMFUL, 0xd95218).addAttributeModifier(Attributes.ATTACK_DAMAGE, Identifier.withDefaultNamespace("effect.slowness"), -0.1F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL).addAttributeModifier(Attributes.ATTACK_SPEED, Identifier.withDefaultNamespace("effect.mining_fatigue"), -0.1F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
     }
 
 
