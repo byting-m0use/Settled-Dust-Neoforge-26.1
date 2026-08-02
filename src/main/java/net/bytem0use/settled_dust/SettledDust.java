@@ -1,8 +1,16 @@
 package net.bytem0use.settled_dust;
 
+import net.bytem0use.settled_dust.client.renderers.MummifiedCorpseRenderer;
+import net.bytem0use.settled_dust.common.entities.egyptian.MummifiedCorpse;
 import net.bytem0use.settled_dust.common.init.SettledDustEffects;
 import net.bytem0use.settled_dust.common.init.SettledDustEntities;
 import net.bytem0use.settled_dust.common.init.SettledDustItems;
+import net.bytem0use.settled_dust.common.init.SettledDustParticles;
+import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -37,11 +45,18 @@ public class SettledDust {
 
         SettledDustEntities.register(modEventBus);
 
+        SettledDustParticles.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
+        modEventBus.addListener(this::createAttributes);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+    }
+
+    private void createAttributes(EntityAttributeCreationEvent event) {
+        event.put(SettledDustEntities.MUMMIFIED_CORPSE.get(), MummifiedCorpse.createAttributes().build());
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
