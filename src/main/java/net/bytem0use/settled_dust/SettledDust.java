@@ -2,11 +2,9 @@ package net.bytem0use.settled_dust;
 
 import net.bytem0use.settled_dust.client.renderers.MummifiedCorpseRenderer;
 import net.bytem0use.settled_dust.common.entities.egyptian.MummifiedCorpse;
-import net.bytem0use.settled_dust.common.init.SettledDustEffects;
-import net.bytem0use.settled_dust.common.init.SettledDustEntities;
-import net.bytem0use.settled_dust.common.init.SettledDustItems;
-import net.bytem0use.settled_dust.common.init.SettledDustParticles;
+import net.bytem0use.settled_dust.common.init.*;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
@@ -39,6 +37,8 @@ public class SettledDust {
 
         NeoForge.EVENT_BUS.register(this);
 
+        SettledDustBlocks.register(modEventBus);
+
         SettledDustEffects.register(modEventBus);
 
         SettledDustItems.register(modEventBus);
@@ -62,8 +62,15 @@ public class SettledDust {
     private void commonSetup(FMLCommonSetupEvent event) {
     }
 
-    // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+        }
+
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(SettledDustBlocks.CREEPER_SANDSTONE_ENGRAVINGS);
+            event.accept(SettledDustBlocks.ENDERMAN_SANDSTONE_ENGRAVINGS);
+            event.accept(SettledDustBlocks.ZOMBIE_SANDSTONE_ENGRAVINGS);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

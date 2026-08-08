@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sd:block/creeper_sandstone_engravings"
+  }
+}

@@ -2,5 +2,9 @@
   "effect.sd.deteriorate": "Deterioration",
   "effect.sd.deteriorate.description": "Causes weakened damage and mining strength",
 
-  "item.sd.undead_heart": "Undead Heart"
+  "item.sd.undead_heart": "Undead Heart",
+
+  "block.sd.creeper_sandstone_engravings": "Creeper Sandstone Engravings",
+  "block.sd.zombie_sandstone_engravings": "Zombie Sandstone Engravings",
+  "block.sd.enderman_sandstone_engravings": "Enderman Sandstone Engravings"
 }

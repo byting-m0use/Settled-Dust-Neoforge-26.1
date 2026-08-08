@@ -12,16 +12,16 @@ public class SettledDustItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(SettledDust.MOD_ID);
 
     //Ancient Egyptian Section of Items
-    public static final DeferredItem<Item> TOTEM_OF_THE_MOON;
-    public static final DeferredItem<Item> TOTEM_OF_THE_SUN;
+    //public static final DeferredItem<Item> TOTEM_OF_THE_MOON;
+    //public static final DeferredItem<Item> TOTEM_OF_THE_SUN;
     public static final DeferredItem<Item> UNDEAD_HEART;
-    public static final DeferredItem<Item> DUST_OF_THE_ANCIENT;
+    //public static final DeferredItem<Item> DUST_OF_THE_ANCIENT;
 
     static {
-        TOTEM_OF_THE_MOON = ITEMS.registerSimpleItem("totem_of_the_moon");
-        TOTEM_OF_THE_SUN = ITEMS.registerSimpleItem("totem_of_the_sun");
+        //TOTEM_OF_THE_MOON = ITEMS.registerSimpleItem("totem_of_the_moon");
+        //TOTEM_OF_THE_SUN = ITEMS.registerSimpleItem("totem_of_the_sun");
         UNDEAD_HEART = ITEMS.registerSimpleItem("undead_heart");
-        DUST_OF_THE_ANCIENT = ITEMS.registerSimpleItem("dust_of_the_ancient");
+        //DUST_OF_THE_ANCIENT = ITEMS.registerSimpleItem("dust_of_the_ancient");
     }
 
 

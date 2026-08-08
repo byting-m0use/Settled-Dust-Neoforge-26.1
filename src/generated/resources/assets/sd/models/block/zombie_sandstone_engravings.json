@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sd:block/zombie_sandstone_engravings"
+  }
+}
