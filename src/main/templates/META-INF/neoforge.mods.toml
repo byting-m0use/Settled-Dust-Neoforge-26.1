@@ -73,6 +73,10 @@ Example mod description.
     # Side this dependency is applied on - BOTH, CLIENT, or SERVER
     side="BOTH"
 
+#Mixin
+[[mixins]]
+config="legendary_monsters.mixins.json"
+
 # Here's another dependency
 [[dependencies.${mod_id}]]
     modId="minecraft"
