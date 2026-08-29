@@ -1,6 +1,7 @@
 package net.bytem0use.settled_dust.common.init;
 
 import net.bytem0use.settled_dust.SettledDust;
+import net.bytem0use.settled_dust.common.blocks.ArtifactBindingTable;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
@@ -33,6 +34,9 @@ public class SettledDustBlocks {
     public static final DeferredBlock<Block> ENDERMAN_SANDSTONE_ENGRAVINGS = registerBlock("enderman_sandstone_engravings",
             properties -> new Block(properties.strength(2f)
                     .requiresCorrectToolForDrops().sound(SoundType.SAND)));
+
+    public static final DeferredBlock<Block> ARTIFACT_BINDING_TABLE= registerBlock("artifact_binding_table",
+            properties -> new ArtifactBindingTable(properties.strength(2F).requiresCorrectToolForDrops()));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {

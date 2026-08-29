@@ -47,6 +47,8 @@ public class SettledDust {
 
         SettledDustParticles.register(modEventBus);
 
+        SettledDustBlockEntities.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
         modEventBus.addListener(this::createAttributes);
